@@ -1,0 +1,14 @@
+{
+  "name": "geo-society-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site da Geo Society (futebol society, lazer e eventos) em HTML, CSS e JavaScript puro.",
+  "scripts": {
+    "start": "live-server --port=5500 --open=/index.html",
+    "dev": "live-server --port=5500 --open=/index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "license": "UNLICENSED"
+}
