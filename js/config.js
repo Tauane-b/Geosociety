@@ -3,7 +3,7 @@ const CFG={
  whatsapp:"5511944460770",            // WhatsApp da Geo (só números, com 55 + DDD)
  endereco:"R. Francisco Pedroso de Toledo, 555 - Vila Liviero, São Paulo - SP, 04185-150",
  horario:"Consulte os horários no Google",
- instagram:"https://instagram.com/",  // [PREENCHER]
+ instagram:"https://www.instagram.com/geosocietyquadras_/",  // [PREENCHER]
  maps:"https://www.google.com/maps/search/?api=1&query=Geo+Society+R.+Francisco+Pedroso+de+Toledo+555+S%C3%A3o+Paulo", // pode trocar pelo link do Google Meu Negócio
  escolinha:"[PREENCHER] dias e horários",
  mapaBusca:"R. Francisco Pedroso de Toledo, 555, Vila Liviero, São Paulo - SP",  // endereço usado na rota
